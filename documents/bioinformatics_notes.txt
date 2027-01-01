@@ -1,0 +1,15 @@
+FASTA format
+
+A FASTA record begins with a definition or header line starting with the greater-than symbol (>). The following lines contain a biological sequence, such as a DNA, RNA, or protein sequence. The header usually contains an identifier and may include a description.
+
+DNA sequence alphabet
+
+The standard DNA bases are adenine (A), cytosine (C), guanine (G), and thymine (T). IUPAC nucleotide codes also include ambiguity symbols. For example, N means any nucleotide (A, C, G, or T). A validator should distinguish recognized IUPAC symbols from characters that are not valid nucleotide codes.
+
+Sequence quality
+
+Sequence validation checks whether characters follow the expected alphabet and whether the sequence format is well formed. Validation alone does not prove that a sequence is biologically correct or that it belongs to a particular organism.
+
+BLAST
+
+BLAST is a tool for finding regions of similarity between biological sequences. It can help identify sequence matches in a database. A similarity match should be interpreted with alignment length, identity, statistical significance, and biological context in mind.
